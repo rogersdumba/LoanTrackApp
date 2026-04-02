@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-['Inter'] text-slate-800 bg-[#F8F9FB];
+  }
+  h1, h2, h3, h4, .font-display {
+    @apply font-['Outfit'];
+  }
+}
+
+@layer components {
+  .shadow-premium {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+  }
+  
+  .shadow-soft {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03);
+  }
+
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+
+  .sidebar-item-active {
+    @apply bg-emerald-500 text-white shadow-lg shadow-emerald-200;
+  }
+
+  .stat-card-blue { @apply bg-[#80C9F0] text-white shadow-lg shadow-blue-100; }
+  .stat-card-green { @apply bg-[#66C691] text-white shadow-lg shadow-emerald-100; }
+  .stat-card-orange { @apply bg-[#F6AD55] text-white shadow-lg shadow-orange-100; }
+  .stat-card-indigo { @apply bg-[#81E6D9] text-white shadow-lg shadow-cyan-100; }
+}
+
